@@ -1,0 +1,185 @@
+[
+  {
+    "run_id": "RUN20261122203427824546",
+    "timestamp": "2026-11-22T20:35:13.397337",
+    "workflow": "full_plan",
+    "status": "failed",
+    "stages": [
+      {
+        "stage": "Objective Definer",
+        "status": "failed",
+        "duration_seconds": 45.01,
+        "failure_class": "timeout",
+        "error": ""
+      }
+    ]
+  },
+  {
+    "run_id": "RUN20261123000734970860",
+    "timestamp": "2026-11-23T00:07:53.402902",
+    "workflow": "full_plan",
+    "status": "failed",
+    "stages": [
+      {
+        "stage": "Objective Definer",
+        "status": "completed",
+        "duration_seconds": 13.8
+      },
+      {
+        "stage": "Regulatory Intelligence",
+        "status": "failed",
+        "duration_seconds": 3.85,
+        "failure_class": "agent_or_tool_error",
+        "error": "Error code: 400 - {'error': {'message': \"Unsupported value: 'reasoning_effort' does not support 'none' with this model. Supported values are: 'low', 'medium', 'high', and 'xhigh'.\", 'type': 'invalid_request_error', 'param': 'reasoning_effort', 'code': 'unsupported_value'}}"
+      }
+    ]
+  },
+  {
+    "run_id": "RUN20261123001745417353",
+    "timestamp": "2026-11-23T00:18:06.056890",
+    "workflow": "full_plan",
+    "status": "failed",
+    "stages": [
+      {
+        "stage": "Objective Definer",
+        "status": "completed",
+        "duration_seconds": 15.44
+      },
+      {
+        "stage": "Regulatory Intelligence",
+        "status": "failed",
+        "duration_seconds": 3.93,
+        "failure_class": "agent_or_tool_error",
+        "error": "Error code: 400 - {'error': {'message': \"Unsupported value: 'reasoning_effort' does not support 'none' with this model. Supported values are: 'low', 'medium', 'high', and 'xhigh'.\", 'type': 'invalid_request_error', 'param': 'reasoning_effort', 'code': 'unsupported_value'}}"
+      }
+    ]
+  },
+  {
+    "run_id": "RUN20261123002937277326",
+    "timestamp": "2026-11-23T00:30:56.499926",
+    "workflow": "full_plan",
+    "status": "completed",
+    "stages": [
+      {
+        "stage": "Objective Definer",
+        "status": "completed",
+        "duration_seconds": 17.05
+      },
+      {
+        "stage": "Regulatory Intelligence",
+        "status": "completed",
+        "duration_seconds": 17.11
+      },
+      {
+        "stage": "Formulation Agent",
+        "status": "completed",
+        "duration_seconds": 43.05
+      }
+    ],
+    "retrieval_calls": 3
+  },
+  {
+    "run_id": "RUN20261123203010270699",
+    "timestamp": "2026-11-23T20:32:20.349184",
+    "workflow": "full_plan",
+    "status": "failed",
+    "stages": [
+      {
+        "stage": "Objective Definer",
+        "status": "completed",
+        "duration_seconds": 34.24
+      },
+      {
+        "stage": "Regulatory Intelligence",
+        "status": "completed",
+        "duration_seconds": 33.63
+      },
+      {
+        "stage": "Formulation Agent",
+        "status": "failed",
+        "duration_seconds": 60.01,
+        "failure_class": "timeout",
+        "error": ""
+      }
+    ],
+    "retrieval_calls": 4
+  },
+  {
+    "run_id": "RUN20261123203630925640",
+    "timestamp": "2026-11-23T20:38:27.061237",
+    "workflow": "full_plan",
+    "status": "failed",
+    "stages": [
+      {
+        "stage": "Objective Definer",
+        "status": "completed",
+        "duration_seconds": 33.89
+      },
+      {
+        "stage": "Regulatory Intelligence",
+        "status": "completed",
+        "duration_seconds": 20.07
+      },
+      {
+        "stage": "Formulation Agent",
+        "status": "failed",
+        "duration_seconds": 60.01,
+        "failure_class": "timeout",
+        "error": ""
+      }
+    ],
+    "retrieval_calls": 1
+  },
+  {
+    "run_id": "RUN20261123204006401422",
+    "timestamp": "2026-11-23T20:42:13.269555",
+    "workflow": "full_plan",
+    "status": "failed",
+    "stages": [
+      {
+        "stage": "Objective Definer",
+        "status": "completed",
+        "duration_seconds": 32.84
+      },
+      {
+        "stage": "Regulatory Intelligence",
+        "status": "completed",
+        "duration_seconds": 31.83
+      },
+      {
+        "stage": "Formulation Agent",
+        "status": "failed",
+        "duration_seconds": 60.01,
+        "failure_class": "timeout",
+        "error": ""
+      }
+    ],
+    "retrieval_calls": 5
+  },
+  {
+    "run_id": "RUN20261123204635812987",
+    "timestamp": "2026-11-23T20:48:53.289710",
+    "workflow": "full_plan",
+    "status": "failed",
+    "stages": [
+      {
+        "stage": "Objective Definer",
+        "status": "completed",
+        "duration_seconds": 22.29
+      },
+      {
+        "stage": "Regulatory Intelligence",
+        "status": "completed",
+        "duration_seconds": 23.03
+      },
+      {
+        "stage": "Formulation Agent",
+        "status": "failed",
+        "duration_seconds": 90.0,
+        "failure_class": "timeout",
+        "error": ""
+      }
+    ],
+    "retrieval_calls": 1
+  }
+]

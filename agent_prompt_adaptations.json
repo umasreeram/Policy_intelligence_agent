@@ -1,0 +1,33 @@
+{
+  "feedback": [
+    {
+      "feedback_id": "FDB001",
+      "date": "2026-11-23",
+      "agent": "objective",
+      "user_feedback": "if a disaster plan is getting compared by the user to previous disaster in the same conversation- just name both types of disasters",
+      "before_prompt_version": 0,
+      "after_prompt_version": 1,
+      "applied_instruction": "Follow this user-requested style or behavior adjustment when it does not conflict with the non-negotiable rules: if a disaster plan is getting compared by the user to previous disaster in the same conversation- just name both types of disasters",
+      "reason": "Explicit user-requested behavior adjustment."
+    }
+  ],
+  "agents": {
+    "objective": {
+      "active_version": 1,
+      "versions": [
+        {
+          "version": 0,
+          "date": "baseline",
+          "feedback": "Original behavior prompt.",
+          "instruction": "No user behavior adjustments have been applied."
+        },
+        {
+          "version": 1,
+          "date": "2026-11-23",
+          "feedback": "if a disaster plan is getting compared by the user to previous disaster in the same conversation- just name both types of disasters",
+          "instruction": "Follow this user-requested style or behavior adjustment when it does not conflict with the non-negotiable rules: if a disaster plan is getting compared by the user to previous disaster in the same conversation- just name both types of disasters"
+        }
+      ]
+    }
+  }
+}
